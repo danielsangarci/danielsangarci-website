@@ -3,6 +3,72 @@
 - type: preprint
   type_label: Preprint
   year: 2026
+  title: Changes in the wing spot pattern of the endangered butterfly <i>Phengaris
+    teleius</i> thirty years after its reintroduction
+  url: https://doi.org/10.64898/2026.11.25.768883
+  authors: <strong>Sánchez-García, D.</strong>, Casacci, L. P., Wynhoff, I., Chiara,
+    V., and Witek, M.
+  venue: <i>bioRxiv</i>
+  doi: 10.64898/2026.11.25.768883
+  data:
+    - https://doi.org/10.5281/zenodo.23959598
+  oa: true
+  metrics: true
+  abstract: 1. Reintroduced insect populations founded by few individuals can change
+    in phenotype through founder effects, genetic drift and new environmental conditions.
+    Butterfly wing spot patterns, their fluctuating asymmetry and their variability
+    can reflect such changes and population stress. 2. We studied the spot pattern
+    of the hindwing underside of 267 <i>Phengaris teleius</i> butterflies from the
+    Polish source metapopulation at the time of their reintroduction to the Netherlands
+    in 1990, and from the current Polish and Dutch metapopulations (2019-2020). We
+    analysed the presence, size, asymmetry and fusion of the spots, and the shape
+    and variability of the spot pattern. 3. The reintroduced Dutch metapopulation
+    differed in spot pattern shape from both Polish ones and was less variable than
+    the source metapopulation. The two Polish metapopulations did not differ from
+    each other in shape. Dutch butterflies also had a more frequent spot 11 than the
+    current Polish metapopulation and a larger spot 1 than the source ones, and the
+    concordance between both wings in the presence of the facultative spots differed
+    among metapopulations, being lowest in the Dutch one. Only the presence of spot
+    10 in females and spot fusion in males changed in the Polish metapopulation between
+    1990 and 2019. 4. These results agree with the founder effect and the loss of
+    genetic variability after the reintroduction, although local adaptation or plasticity
+    cannot be ruled out. Although based on a single reintroduction, these results
+    suggest that spot pattern variability, measured from photographs, could complement
+    the genetic monitoring of reintroduced insect populations.
+  bibtex: |-
+    @misc{sanchezgarcia2026changes,
+      title = {Changes in the wing spot pattern of the endangered butterfly Phengaris teleius thirty years after its reintroduction},
+      author = {Sánchez-García, Daniel and Casacci, Luca Pietro and Wynhoff, Irma and Chiara, Violette and Witek, Magdalena},
+      year = {2026},
+      howpublished = {bioRxiv},
+      doi = {10.64898/2026.11.25.768883}
+    }
+  scholar_total: 92
+  scholar_h: 5
+  scholar_by_year:
+    - year: 2016
+      'n': 1
+    - year: 2018
+      'n': 1
+    - year: 2019
+      'n': 3
+    - year: 2020
+      'n': 3
+    - year: 2021
+      'n': 6
+    - year: 2022
+      'n': 6
+    - year: 2023
+      'n': 8
+    - year: 2024
+      'n': 15
+    - year: 2025
+      'n': 19
+    - year: 2026
+      'n': 30
+- type: preprint
+  type_label: Preprint
+  year: 2026
   title: Temperature and management reduce the abundance of the invasive Argentine
     ant (<i>Linepithema humile</i>)
   url: https://doi.org/10.64898/2026.10.08.756264
@@ -49,29 +115,6 @@
       howpublished = {bioRxiv},
       doi = {10.64898/2026.10.08.756264}
     }
-  scholar_total: 92
-  scholar_h: 5
-  scholar_by_year:
-    - year: 2016
-      'n': 1
-    - year: 2018
-      'n': 1
-    - year: 2019
-      'n': 3
-    - year: 2020
-      'n': 3
-    - year: 2021
-      'n': 6
-    - year: 2022
-      'n': 6
-    - year: 2023
-      'n': 8
-    - year: 2024
-      'n': 15
-    - year: 2025
-      'n': 19
-    - year: 2026
-      'n': 30
 - type: article
   type_label: Journal article
   year: 2026
@@ -284,10 +327,10 @@
     - ant-community-ecology-donana
   oa: true
   metrics: true
-  cited: 15
+  cited: 16
   cites_by_year:
     - year: 2026
-      'n': 7
+      'n': 8
     - year: 2025
       'n': 4
     - year: 2024
@@ -296,7 +339,7 @@
       'n': 1
     - year: 2022
       'n': 2
-  s2_cited: 7
+  s2_cited: 8
   s2_influential: 0
   s2_url: https://www.semanticscholar.org/paper/89b6fccf380856b2b34b2b1312c7e559f449cd40
   scholar: 22
