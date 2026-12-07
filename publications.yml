@@ -14,13 +14,16 @@
     - https://doi.org/10.5281/zenodo.23959598
   oa: true
   metrics: true
+  s2_cited: 0
+  s2_influential: 0
+  s2_url: https://www.semanticscholar.org/paper/60ab83fccbc85799206f48814b2e46acece2035d
   abstract: 1. Reintroduced insect populations founded by few individuals can change
     in phenotype through founder effects, genetic drift and new environmental conditions.
     Butterfly wing spot patterns, their fluctuating asymmetry and their variability
     can reflect such changes and population stress. 2. We studied the spot pattern
     of the hindwing underside of 267 <i>Phengaris teleius</i> butterflies from the
     Polish source metapopulation at the time of their reintroduction to the Netherlands
-    in 1990, and from the current Polish and Dutch metapopulations (2019-2020). We
+    in 1990, and from the current Polish and Dutch metapopulations (2019–2020). We
     analysed the presence, size, asymmetry and fusion of the spots, and the shape
     and variability of the spot pattern. 3. The reintroduced Dutch metapopulation
     differed in spot pattern shape from both Polish ones and was less variable than
@@ -228,15 +231,15 @@
     - phd-thesis
   oa: true
   metrics: true
-  cited: 4
+  cited: 5
   cites_by_year:
     - year: 2026
-      'n': 1
+      'n': 2
     - year: 2025
       'n': 2
     - year: 2024
       'n': 1
-  s2_cited: 4
+  s2_cited: 5
   s2_influential: 0
   s2_url: https://www.semanticscholar.org/paper/5a0abd7493a42f30c35e43573a32a6196757a3a9
   scholar: 4
@@ -291,15 +294,15 @@
     - urban-heat-island-lasius
   oa: true
   metrics: true
-  cited: 24
+  cited: 26
   cites_by_year:
     - year: 2026
-      'n': 15
+      'n': 16
     - year: 2025
-      'n': 5
+      'n': 6
     - year: 2024
       'n': 4
-  s2_cited: 15
+  s2_cited: 16
   s2_influential: 0
   s2_url: https://www.semanticscholar.org/paper/ae28335953a291f80ff83a2f21182f0741ce5b8e
   scholar: 32

@@ -44,15 +44,15 @@
       "oa_url": "https://iris.unito.it/bitstream/2318/1978112/1/Author_copy_Trigos-Peral_et_al_2024_Stoten.pdf",
       "pdf": "https://iris.unito.it/bitstream/2318/1978112/1/Author_copy_Trigos-Peral_et_al_2024_Stoten.pdf",
       "web": "https://doi.org/10.1016/j.scitotenv.2024.170157",
-      "citas": 24,
+      "citas": 26,
       "citas_anio": [
         {
           "anio": 2026,
-          "n": 15
+          "n": 16
         },
         {
           "anio": 2025,
-          "n": 5
+          "n": 6
         },
         {
           "anio": 2024,
@@ -60,9 +60,50 @@
         }
       ],
       "en_orcid": true,
-      "s2_citas": 15,
+      "s2_citas": 16,
       "s2_influyentes": 0,
       "s2_url": "https://www.semanticscholar.org/paper/ae28335953a291f80ff83a2f21182f0741ce5b8e"
+    },
+    {
+      "doi": "10.3897/afrinvertebr.67.180461",
+      "tipo": "article",
+      "openalex": "https://openalex.org/W4417117108",
+      "preprint_de": null,
+      "anio": 2026,
+      "fecha": "2026-05-11",
+      "titulo": "Uncovering ant diversity across forest successional stages in the Yangambi Biosphere Reserve (DRC): Insights from Winkler and pitfall trap sampling",
+      "autores": [
+        "Ambakina, H.",
+        "Gómez, K.",
+        "Monzenga, J.-C.",
+        "Sánchez-García, D.",
+        "Dekoninck, W."
+      ],
+      "autores_bib": [
+        "Ambakina, Hervé",
+        "Gómez, Kiko",
+        "Monzenga, Jean-Claude",
+        "Sánchez-García, Daniel",
+        "Dekoninck, Wouter"
+      ],
+      "revista": "African Invertebrates",
+      "volumen": "67",
+      "numero": "1",
+      "paginas": "65-91",
+      "editorial": "Pensoft Publishers",
+      "resumen": "Litter ant communities constitute an important component of biodiversity in tropical regions. They are currently used in several ecosystem management programmes to assess forest health. The aim of this study was to uncover the ant diversity across forest successional stages (fallow land, secondary forest and primary forest) in the Yangambi Biosphere Reserve, the Democratic Republic of the Congo. These habitats were sampled at six localities using pitfall traps and Winkler extractions. In total, 190 ant species belonging to 50 genera and eight subfamilies were recorded in the Yangambi Biosphere Reserve. Ant diversity increased significantly along the successional gradient, being lowest in fallow land, intermediate in secondary forest, and highest in primary forest. Sixty ant species were shared across all three habitats, while each habitat supported a distinct assemblage of species. Primary forests contained the greatest number of exclusive species, followed by secondary forests and fallow land. Winkler extractors captured substantially more ant species than pitfall traps, recording nearly 50% greater species richness. However, a significant portion of the ant fauna in the Yangambi Biosphere Reserve likely remains unrecorded, and additional sampling methods (like arboreal traps, net sweeping and baiting) could provide a more complete picture of its biodiversity.",
+      "oa": true,
+      "oa_url": "https://doi.org/10.3897/afrinvertebr.67.180461",
+      "pdf": null,
+      "web": "https://doi.org/10.3897/afrinvertebr.67.180461",
+      "citas": 1,
+      "citas_anio": [
+        {
+          "anio": 2026,
+          "n": 1
+        }
+      ],
+      "en_orcid": true
     },
     {
       "doi": "10.1371/journal.pone.0267547",
@@ -156,11 +197,11 @@
       "oa_url": "https://doi.org/10.1016/j.gecco.2024.e03104",
       "pdf": null,
       "web": "https://doi.org/10.1016/j.gecco.2024.e03104",
-      "citas": 4,
+      "citas": 5,
       "citas_anio": [
         {
           "anio": 2026,
-          "n": 1
+          "n": 2
         },
         {
           "anio": 2025,
@@ -172,50 +213,9 @@
         }
       ],
       "en_orcid": true,
-      "s2_citas": 4,
+      "s2_citas": 5,
       "s2_influyentes": 0,
       "s2_url": "https://www.semanticscholar.org/paper/5a0abd7493a42f30c35e43573a32a6196757a3a9"
-    },
-    {
-      "doi": "10.3897/afrinvertebr.67.180461",
-      "tipo": "article",
-      "openalex": "https://openalex.org/W4417117108",
-      "preprint_de": null,
-      "anio": 2026,
-      "fecha": "2026-05-11",
-      "titulo": "Uncovering ant diversity across forest successional stages in the Yangambi Biosphere Reserve (DRC): Insights from Winkler and pitfall trap sampling",
-      "autores": [
-        "Ambakina, H.",
-        "Gómez, K.",
-        "Monzenga, J.-C.",
-        "Sánchez-García, D.",
-        "Dekoninck, W."
-      ],
-      "autores_bib": [
-        "Ambakina, Hervé",
-        "Gómez, Kiko",
-        "Monzenga, Jean-Claude",
-        "Sánchez-García, Daniel",
-        "Dekoninck, Wouter"
-      ],
-      "revista": "African Invertebrates",
-      "volumen": "67",
-      "numero": "1",
-      "paginas": "65-91",
-      "editorial": "Pensoft Publishers",
-      "resumen": "Litter ant communities constitute an important component of biodiversity in tropical regions. They are currently used in several ecosystem management programmes to assess forest health. The aim of this study was to uncover the ant diversity across forest successional stages (fallow land, secondary forest and primary forest) in the Yangambi Biosphere Reserve, the Democratic Republic of the Congo. These habitats were sampled at six localities using pitfall traps and Winkler extractions. In total, 190 ant species belonging to 50 genera and eight subfamilies were recorded in the Yangambi Biosphere Reserve. Ant diversity increased significantly along the successional gradient, being lowest in fallow land, intermediate in secondary forest, and highest in primary forest. Sixty ant species were shared across all three habitats, while each habitat supported a distinct assemblage of species. Primary forests contained the greatest number of exclusive species, followed by secondary forests and fallow land. Winkler extractors captured substantially more ant species than pitfall traps, recording nearly 50% greater species richness. However, a significant portion of the ant fauna in the Yangambi Biosphere Reserve likely remains unrecorded, and additional sampling methods (like arboreal traps, net sweeping and baiting) could provide a more complete picture of its biodiversity.",
-      "oa": true,
-      "oa_url": "https://doi.org/10.3897/afrinvertebr.67.180461",
-      "pdf": null,
-      "web": "https://doi.org/10.3897/afrinvertebr.67.180461",
-      "citas": 1,
-      "citas_anio": [
-        {
-          "anio": 2026,
-          "n": 1
-        }
-      ],
-      "en_orcid": true
     },
     {
       "doi": "10.6084/m9.figshare.23507211",
@@ -546,14 +546,17 @@
       "numero": null,
       "paginas": null,
       "editorial": "openRxiv",
-      "resumen": "1. Reintroduced insect populations founded by few individuals can change in phenotype through founder effects, genetic drift and new environmental conditions. Butterfly wing spot patterns, their fluctuating asymmetry and their variability can reflect such changes and population stress. 2. We studied the spot pattern of the hindwing underside of 267 Phengaris teleius butterflies from the Polish source metapopulation at the time of their reintroduction to the Netherlands in 1990, and from the current Polish and Dutch metapopulations (2019-2020). We analysed the presence, size, asymmetry and fusion of the spots, and the shape and variability of the spot pattern. 3. The reintroduced Dutch metapopulation differed in spot pattern shape from both Polish ones and was less variable than the source metapopulation. The two Polish metapopulations did not differ from each other in shape. Dutch butterflies also had a more frequent spot 11 than the current Polish metapopulation and a larger spot 1 than the source ones, and the concordance between both wings in the presence of the facultative spots differed among metapopulations, being lowest in the Dutch one. Only the presence of spot 10 in females and spot fusion in males changed in the Polish metapopulation between 1990 and 2019. 4. These results agree with the founder effect and the loss of genetic variability after the reintroduction, although local adaptation or plasticity cannot be ruled out. Although based on a single reintroduction, these results suggest that spot pattern variability, measured from photographs, could complement the genetic monitoring of reintroduced insect populations.",
+      "resumen": "1. Reintroduced insect populations founded by few individuals can change in phenotype through founder effects, genetic drift and new environmental conditions. Butterfly wing spot patterns, their fluctuating asymmetry and their variability can reflect such changes and population stress. 2. We studied the spot pattern of the hindwing underside of 267 Phengaris teleius butterflies from the Polish source metapopulation at the time of their reintroduction to the Netherlands in 1990, and from the current Polish and Dutch metapopulations (2019–2020). We analysed the presence, size, asymmetry and fusion of the spots, and the shape and variability of the spot pattern. 3. The reintroduced Dutch metapopulation differed in spot pattern shape from both Polish ones and was less variable than the source metapopulation. The two Polish metapopulations did not differ from each other in shape. Dutch butterflies also had a more frequent spot 11 than the current Polish metapopulation and a larger spot 1 than the source ones, and the concordance between both wings in the presence of the facultative spots differed among metapopulations, being lowest in the Dutch one. Only the presence of spot 10 in females and spot fusion in males changed in the Polish metapopulation between 1990 and 2019. 4. These results agree with the founder effect and the loss of genetic variability after the reintroduction, although local adaptation or plasticity cannot be ruled out. Although based on a single reintroduction, these results suggest that spot pattern variability, measured from photographs, could complement the genetic monitoring of reintroduced insect populations.",
       "oa": true,
       "oa_url": "https://doi.org/10.64898/2026.11.25.768883",
       "pdf": null,
       "web": "https://doi.org/10.64898/2026.11.25.768883",
       "citas": 0,
       "citas_anio": [],
-      "en_orcid": true
+      "en_orcid": true,
+      "s2_citas": 0,
+      "s2_influyentes": 0,
+      "s2_url": "https://www.semanticscholar.org/paper/60ab83fccbc85799206f48814b2e46acece2035d"
     },
     {
       "doi": "10.64898/2025.12.04.692217",
